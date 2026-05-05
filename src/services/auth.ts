@@ -7,13 +7,13 @@ interface LoginResponse {
 export const login = async (
   email: string,
   password: string,
-): Promise<LoginResponse> => {
+): Promise<string> => {
   const res = await api.post<LoginResponse>("/dr/login", {
     email,
     password,
   });
 
-  // Save JWT token in localStorage
-  localStorage.setItem("token", res.data.token);
-  return res.data;
+  console.log(res.data.token);
+
+  return "Hello world";
 };

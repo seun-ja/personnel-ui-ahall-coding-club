@@ -7,7 +7,7 @@ export const getAppointments = async (
   const res = await api.get<{ appointments: Appointment[] }>(
     `/dr/appointments/${doctor_id}`,
   );
-  return res.data.appointments;
+  return [];
 };
 
 export const updateAppointment = async (
