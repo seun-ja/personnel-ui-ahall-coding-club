@@ -1,4 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# Health Personnel UI
+
+This is a web-based Health Management System UI for managing appointments, doctors, and patients. Built with Next.js, React, and Tailwind CSS.
+
+## Features
+
+- User authentication (login)
+- View and manage appointments
+- Doctor and patient management
+- Responsive design
+- Modern UI with Tailwind CSS and Framer Motion
+
+## Folder Structure
+
+```
+src/
+	app/
+		globals.css         # Global styles
+		layout.tsx          # App layout
+		page.tsx            # Login page
+		home/page.tsx       # Home/dashboard page
+	components/
+		AppointmentModal.tsx
+		Navbar.tsx
+		Sidebar.tsx
+	services/
+		api.ts              # Axios instance
+		appointments.ts     # Appointment API functions
+		auth.ts             # Auth API functions
+		jwt.ts              # JWT utilities
+	types/
+		appointments.ts
+		doctor.ts
+		patients.ts
+```
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+# or
+yarn install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the app.
+
+## Tech Stack
+
+- [Next.js](https://nextjs.org/)
+- [React](https://react.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/)
+- [Axios](https://axios-http.com/)
+
+## License
+
+MIT
 
 ## Getting Started
 
